@@ -17,7 +17,7 @@ const SITE = {
   // Each line in this list becomes one paragraph.
   about: [
     "I am a PhD candidate at UC Irvine, in the [Ocean and Climate Dynamics group](https://faculty.sites.uci.edu/drakelab/), advised by Dr. Henri Drake. I am interested in how meltwater from ice shelves and sea ice change the ocean's large-scale overturning circulation, and how changes in the circulation feed back onto ice melt.",
-    "Outside of my research, I enjoy climbing, hiking, baking, and trying new coffees! Along with my labmates, I have also helped co-author a [GFD baby book](https://babysfirstgfd.com/)."
+    "Outside of my research, I enjoy climbing, hiking, baking, and trying new coffees! Along with my labmates, I have also co-authored a [GFD baby book](https://babysfirstgfd.com/)."
   ],
 
   research: [
